@@ -1,7 +1,5 @@
 node_modules
 dist
-.env
-.env.test
 
 /src/generated/prisma
 
@@ -14,3 +12,4 @@ dist
 /generated/prisma
 
 /generated/prisma
+config.bat
