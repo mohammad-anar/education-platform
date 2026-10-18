@@ -6,16 +6,16 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch ./src/server.ts",
-    "start": "tsx ./src/server.ts",
-    "build": "tsc",
+    "dev": "node init && tsx watch ./src/server.ts",
+    "start": "node init && tsx ./src/server.ts",
+    "build": "node init && tsc",
     "test": "vitest run",
     "check:guards": "tsx scripts/check-route-guards.ts",
     "docs:export": "tsx scripts/export-openapi.ts",
     "docs:check": "tsx scripts/check-openapi-coverage.ts",
     "docs:audit": "tsx scripts/deep-swagger-audit.ts",
     "postinstall": "prisma generate",
-    "start:prod": "node dist/server.js"
+    "start:prod": "node init && node dist/server.js"
   },
   "dependencies": {
     "@asteasolutions/zod-to-openapi": "^9.1.0",
@@ -34,6 +34,7 @@
     "ioredis": "^6.0.0",
     "jsonwebtoken": "^9.0.3",
     "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^8.0.1",
     "pdfkit": "^0.18.0",
     "pg": "^8.16.3",

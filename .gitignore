@@ -4,9 +4,7 @@ build
 coverage
 uploads/
 *.log
-.env
-.env.*
-.env.test
 
 /src/generated/prisma
 /generated/prisma
+config.bat
